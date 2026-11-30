@@ -12412,63 +12412,63 @@ export async function jb2aPatreonDatabase(prefix) {
                         loop: { start: 1000, end: 4000 }
                     },
                     open: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Complete_001_001_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BluePurple/OnToken_Cast_Spellbook_Complete_001_001_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BlueTeal/OnToken_Cast_Spellbook_Complete_001_001_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenPurple/OnToken_Cast_Spellbook_Complete_001_001_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenYellow/OnToken_Cast_Spellbook_Complete_001_001_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/OrangeYellow/OnToken_Cast_Spellbook_Complete_001_001_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PinkYellow/OnToken_Cast_Spellbook_Complete_001_001_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PurpleRed/OnToken_Cast_Spellbook_Complete_001_001_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/White/OnToken_Cast_Spellbook_Complete_001_001_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Complete_001_001_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BluePurple/OnToken_Cast_Spellbook_Complete_001_001_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BlueTeal/OnToken_Cast_Spellbook_Complete_001_001_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenPurple/OnToken_Cast_Spellbook_Complete_001_001_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenYellow/OnToken_Cast_Spellbook_Complete_001_001_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/OrangeYellow/OnToken_Cast_Spellbook_Complete_001_001_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PinkYellow/OnToken_Cast_Spellbook_Complete_001_001_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PurpleRed/OnToken_Cast_Spellbook_Complete_001_001_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/White/OnToken_Cast_Spellbook_Complete_001_001_White_3x3_600x600.webm`
                     },
                     closed: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Complete_001_002_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BluePurple/OnToken_Cast_Spellbook_Complete_001_002_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BlueTeal/OnToken_Cast_Spellbook_Complete_001_002_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenPurple/OnToken_Cast_Spellbook_Complete_001_002_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenYellow/OnToken_Cast_Spellbook_Complete_001_002_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/OrangeYellow/OnToken_Cast_Spellbook_Complete_001_002_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PinkYellow/OnToken_Cast_Spellbook_Complete_001_002_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PurpleRed/OnToken_Cast_Spellbook_Complete_001_002_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/White/OnToken_Cast_Spellbook_Complete_001_002_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Complete_001_002_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BluePurple/OnToken_Cast_Spellbook_Complete_001_002_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BlueTeal/OnToken_Cast_Spellbook_Complete_001_002_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenPurple/OnToken_Cast_Spellbook_Complete_001_002_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenYellow/OnToken_Cast_Spellbook_Complete_001_002_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/OrangeYellow/OnToken_Cast_Spellbook_Complete_001_002_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PinkYellow/OnToken_Cast_Spellbook_Complete_001_002_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PurpleRed/OnToken_Cast_Spellbook_Complete_001_002_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/White/OnToken_Cast_Spellbook_Complete_001_002_White_3x3_600x600.webm`
                     }
                 },
                 loop: {
                     open: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Loop_001_001_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BluePurple/OnToken_Cast_Spellbook_Loop_001_001_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BlueTeal/OnToken_Cast_Spellbook_Loop_001_001_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenPurple/OnToken_Cast_Spellbook_Loop_001_001_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenYellow/OnToken_Cast_Spellbook_Loop_001_001_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/OrangeYellow/OnToken_Cast_Spellbook_Loop_001_001_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PinkYellow/OnToken_Cast_Spellbook_Loop_001_001_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PurpleRed/OnToken_Cast_Spellbook_Loop_001_001_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/White/OnToken_Cast_Spellbook_Loop_001_001_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Loop_001_001_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BluePurple/OnToken_Cast_Spellbook_Loop_001_001_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BlueTeal/OnToken_Cast_Spellbook_Loop_001_001_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenPurple/OnToken_Cast_Spellbook_Loop_001_001_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenYellow/OnToken_Cast_Spellbook_Loop_001_001_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/OrangeYellow/OnToken_Cast_Spellbook_Loop_001_001_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PinkYellow/OnToken_Cast_Spellbook_Loop_001_001_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PurpleRed/OnToken_Cast_Spellbook_Loop_001_001_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/White/OnToken_Cast_Spellbook_Loop_001_001_White_3x3_600x600.webm`
                     },
                     closed: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Loop_001_002_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BluePurple/OnToken_Cast_Spellbook_Loop_001_002_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BlueTeal/OnToken_Cast_Spellbook_Loop_001_002_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenPurple/OnToken_Cast_Spellbook_Loop_001_002_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenYellow/OnToken_Cast_Spellbook_Loop_001_002_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/OrangeYellow/OnToken_Cast_Spellbook_Loop_001_002_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PinkYellow/OnToken_Cast_Spellbook_Loop_001_002_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PurpleRed/OnToken_Cast_Spellbook_Loop_001_002_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/White/OnToken_Cast_Spellbook_Loop_001_002_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Loop_001_002_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BluePurple/OnToken_Cast_Spellbook_Loop_001_002_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BlueTeal/OnToken_Cast_Spellbook_Loop_001_002_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenPurple/OnToken_Cast_Spellbook_Loop_001_002_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenYellow/OnToken_Cast_Spellbook_Loop_001_002_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/OrangeYellow/OnToken_Cast_Spellbook_Loop_001_002_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PinkYellow/OnToken_Cast_Spellbook_Loop_001_002_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PurpleRed/OnToken_Cast_Spellbook_Loop_001_002_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/White/OnToken_Cast_Spellbook_Loop_001_002_White_3x3_600x600.webm`
                     }
                 },
                 instant: {
                     open: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Instant_001_001_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BluePurple/OnToken_Cast_Spellbook_Instant_001_001_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BlueTeal/OnToken_Cast_Spellbook_Instant_001_001_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenPurple/OnToken_Cast_Spellbook_Instant_001_001_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenYellow/OnToken_Cast_Spellbook_Instant_001_001_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/OrangeYellow/OnToken_Cast_Spellbook_Instant_001_001_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PinkYellow/OnToken_Cast_Spellbook_Instant_001_001_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PurpleRed/OnToken_Cast_Spellbook_Instant_001_001_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/White/OnToken_Cast_Spellbook_Instant_001_001_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Instant_001_001_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BluePurple/OnToken_Cast_Spellbook_Instant_001_001_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/BlueTeal/OnToken_Cast_Spellbook_Instant_001_001_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenPurple/OnToken_Cast_Spellbook_Instant_001_001_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/GreenYellow/OnToken_Cast_Spellbook_Instant_001_001_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/OrangeYellow/OnToken_Cast_Spellbook_Instant_001_001_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PinkYellow/OnToken_Cast_Spellbook_Instant_001_001_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/PurpleRed/OnToken_Cast_Spellbook_Instant_001_001_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/001/White/OnToken_Cast_Spellbook_Instant_001_001_White_3x3_600x600.webm`
                     }
                 }
             },
@@ -12478,63 +12478,63 @@ export async function jb2aPatreonDatabase(prefix) {
                         loop: { start: 1000, end: 4000 }
                     },
                     open: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/Blue/OnToken_Cast_Spellbook_Complete_002_001_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BluePurple/OnToken_Cast_Spellbook_Complete_002_001_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BlueTeal/OnToken_Cast_Spellbook_Complete_002_001_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenPurple/OnToken_Cast_Spellbook_Complete_002_001_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenYellow/OnToken_Cast_Spellbook_Complete_002_001_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/OrangeYellow/OnToken_Cast_Spellbook_Complete_002_001_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PinkYellow/OnToken_Cast_Spellbook_Complete_002_001_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PurpleRed/OnToken_Cast_Spellbook_Complete_002_001_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/White/OnToken_Cast_Spellbook_Complete_002_001_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/Blue/OnToken_Cast_Spellbook_Complete_002_001_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BluePurple/OnToken_Cast_Spellbook_Complete_002_001_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BlueTeal/OnToken_Cast_Spellbook_Complete_002_001_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenPurple/OnToken_Cast_Spellbook_Complete_002_001_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenYellow/OnToken_Cast_Spellbook_Complete_002_001_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/OrangeYellow/OnToken_Cast_Spellbook_Complete_002_001_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PinkYellow/OnToken_Cast_Spellbook_Complete_002_001_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PurpleRed/OnToken_Cast_Spellbook_Complete_002_001_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/White/OnToken_Cast_Spellbook_Complete_002_001_White_3x3_600x600.webm`
                     },
                     closed: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/Blue/OnToken_Cast_Spellbook_Complete_002_002_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BluePurple/OnToken_Cast_Spellbook_Complete_002_002_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BlueTeal/OnToken_Cast_Spellbook_Complete_002_002_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenPurple/OnToken_Cast_Spellbook_Complete_002_002_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenYellow/OnToken_Cast_Spellbook_Complete_002_002_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/OrangeYellow/OnToken_Cast_Spellbook_Complete_002_002_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PinkYellow/OnToken_Cast_Spellbook_Complete_002_002_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PurpleRed/OnToken_Cast_Spellbook_Complete_002_002_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/White/OnToken_Cast_Spellbook_Complete_002_002_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/Blue/OnToken_Cast_Spellbook_Complete_002_002_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BluePurple/OnToken_Cast_Spellbook_Complete_002_002_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BlueTeal/OnToken_Cast_Spellbook_Complete_002_002_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenPurple/OnToken_Cast_Spellbook_Complete_002_002_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenYellow/OnToken_Cast_Spellbook_Complete_002_002_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/OrangeYellow/OnToken_Cast_Spellbook_Complete_002_002_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PinkYellow/OnToken_Cast_Spellbook_Complete_002_002_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PurpleRed/OnToken_Cast_Spellbook_Complete_002_002_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/White/OnToken_Cast_Spellbook_Complete_002_002_White_3x3_600x600.webm`
                     }
                 },
                 loop: {
                     open: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/Blue/OnToken_Cast_Spellbook_Loop_002_001_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BluePurple/OnToken_Cast_Spellbook_Loop_002_001_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BlueTeal/OnToken_Cast_Spellbook_Loop_002_001_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenPurple/OnToken_Cast_Spellbook_Loop_002_001_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenYellow/OnToken_Cast_Spellbook_Loop_002_001_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/OrangeYellow/OnToken_Cast_Spellbook_Loop_002_001_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PinkYellow/OnToken_Cast_Spellbook_Loop_002_001_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PurpleRed/OnToken_Cast_Spellbook_Loop_002_001_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/White/OnToken_Cast_Spellbook_Loop_002_001_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/Blue/OnToken_Cast_Spellbook_Loop_002_001_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BluePurple/OnToken_Cast_Spellbook_Loop_002_001_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BlueTeal/OnToken_Cast_Spellbook_Loop_002_001_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenPurple/OnToken_Cast_Spellbook_Loop_002_001_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenYellow/OnToken_Cast_Spellbook_Loop_002_001_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/OrangeYellow/OnToken_Cast_Spellbook_Loop_002_001_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PinkYellow/OnToken_Cast_Spellbook_Loop_002_001_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PurpleRed/OnToken_Cast_Spellbook_Loop_002_001_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/White/OnToken_Cast_Spellbook_Loop_002_001_White_3x3_600x600.webm`
                     },
                     closed: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/Blue/OnToken_Cast_Spellbook_Loop_002_002_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BluePurple/OnToken_Cast_Spellbook_Loop_002_002_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BlueTeal/OnToken_Cast_Spellbook_Loop_002_002_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenPurple/OnToken_Cast_Spellbook_Loop_002_002_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenYellow/OnToken_Cast_Spellbook_Loop_002_002_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/OrangeYellow/OnToken_Cast_Spellbook_Loop_002_002_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PinkYellow/OnToken_Cast_Spellbook_Loop_002_002_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PurpleRed/OnToken_Cast_Spellbook_Loop_002_002_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/White/OnToken_Cast_Spellbook_Loop_002_002_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/Blue/OnToken_Cast_Spellbook_Loop_002_002_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BluePurple/OnToken_Cast_Spellbook_Loop_002_002_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BlueTeal/OnToken_Cast_Spellbook_Loop_002_002_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenPurple/OnToken_Cast_Spellbook_Loop_002_002_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenYellow/OnToken_Cast_Spellbook_Loop_002_002_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/OrangeYellow/OnToken_Cast_Spellbook_Loop_002_002_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PinkYellow/OnToken_Cast_Spellbook_Loop_002_002_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PurpleRed/OnToken_Cast_Spellbook_Loop_002_002_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/White/OnToken_Cast_Spellbook_Loop_002_002_White_3x3_600x600.webm`
                     }
                 },
                 instant: {
                     open: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/Blue/OnToken_Cast_Spellbook_Instant_002_001_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BluePurple/OnToken_Cast_Spellbook_Instant_002_001_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BlueTeal/OnToken_Cast_Spellbook_Instant_002_001_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenPurple/OnToken_Cast_Spellbook_Instant_002_001_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenYellow/OnToken_Cast_Spellbook_Instant_002_001_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/OrangeYellow/OnToken_Cast_Spellbook_Instant_002_001_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PinkYellow/OnToken_Cast_Spellbook_Instant_002_001_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PurpleRed/OnToken_Cast_Spellbook_Instant_002_001_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/White/OnToken_Cast_Spellbook_Instant_002_001_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/Blue/OnToken_Cast_Spellbook_Instant_002_001_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BluePurple/OnToken_Cast_Spellbook_Instant_002_001_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/BlueTeal/OnToken_Cast_Spellbook_Instant_002_001_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenPurple/OnToken_Cast_Spellbook_Instant_002_001_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/GreenYellow/OnToken_Cast_Spellbook_Instant_002_001_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/OrangeYellow/OnToken_Cast_Spellbook_Instant_002_001_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PinkYellow/OnToken_Cast_Spellbook_Instant_002_001_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/PurpleRed/OnToken_Cast_Spellbook_Instant_002_001_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/002/White/OnToken_Cast_Spellbook_Instant_002_001_White_3x3_600x600.webm`
                     }
                 }
             },
@@ -12544,63 +12544,63 @@ export async function jb2aPatreonDatabase(prefix) {
                         loop: { start: 1000, end: 4000 }
                     },
                     open: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/Blue/OnToken_Cast_Spellbook_Complete_003_001_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BluePurple/OnToken_Cast_Spellbook_Complete_003_001_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BlueTeal/OnToken_Cast_Spellbook_Complete_003_001_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenPurple/OnToken_Cast_Spellbook_Complete_003_001_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenYellow/OnToken_Cast_Spellbook_Complete_003_001_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/OrangeYellow/OnToken_Cast_Spellbook_Complete_003_001_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PinkYellow/OnToken_Cast_Spellbook_Complete_003_001_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PurpleRed/OnToken_Cast_Spellbook_Complete_003_001_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/White/OnToken_Cast_Spellbook_Complete_003_001_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/Blue/OnToken_Cast_Spellbook_Complete_003_001_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BluePurple/OnToken_Cast_Spellbook_Complete_003_001_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BlueTeal/OnToken_Cast_Spellbook_Complete_003_001_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenPurple/OnToken_Cast_Spellbook_Complete_003_001_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenYellow/OnToken_Cast_Spellbook_Complete_003_001_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/OrangeYellow/OnToken_Cast_Spellbook_Complete_003_001_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PinkYellow/OnToken_Cast_Spellbook_Complete_003_001_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PurpleRed/OnToken_Cast_Spellbook_Complete_003_001_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/White/OnToken_Cast_Spellbook_Complete_003_001_White_3x3_600x600.webm`
                     },
                     closed: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/Blue/OnToken_Cast_Spellbook_Complete_003_002_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BluePurple/OnToken_Cast_Spellbook_Complete_003_002_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BlueTeal/OnToken_Cast_Spellbook_Complete_003_002_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenPurple/OnToken_Cast_Spellbook_Complete_003_002_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenYellow/OnToken_Cast_Spellbook_Complete_003_002_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/OrangeYellow/OnToken_Cast_Spellbook_Complete_003_002_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PinkYellow/OnToken_Cast_Spellbook_Complete_003_002_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PurpleRed/OnToken_Cast_Spellbook_Complete_003_002_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/White/OnToken_Cast_Spellbook_Complete_003_002_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/Blue/OnToken_Cast_Spellbook_Complete_003_002_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BluePurple/OnToken_Cast_Spellbook_Complete_003_002_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BlueTeal/OnToken_Cast_Spellbook_Complete_003_002_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenPurple/OnToken_Cast_Spellbook_Complete_003_002_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenYellow/OnToken_Cast_Spellbook_Complete_003_002_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/OrangeYellow/OnToken_Cast_Spellbook_Complete_003_002_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PinkYellow/OnToken_Cast_Spellbook_Complete_003_002_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PurpleRed/OnToken_Cast_Spellbook_Complete_003_002_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/White/OnToken_Cast_Spellbook_Complete_003_002_White_3x3_600x600.webm`
                     }
                 },
                 loop: {
                     open: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/Blue/OnToken_Cast_Spellbook_Loop_003_001_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BluePurple/OnToken_Cast_Spellbook_Loop_003_001_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BlueTeal/OnToken_Cast_Spellbook_Loop_003_001_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenPurple/OnToken_Cast_Spellbook_Loop_003_001_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenYellow/OnToken_Cast_Spellbook_Loop_003_001_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/OrangeYellow/OnToken_Cast_Spellbook_Loop_003_001_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PinkYellow/OnToken_Cast_Spellbook_Loop_003_001_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PurpleRed/OnToken_Cast_Spellbook_Loop_003_001_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/White/OnToken_Cast_Spellbook_Loop_003_001_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/Blue/OnToken_Cast_Spellbook_Loop_003_001_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BluePurple/OnToken_Cast_Spellbook_Loop_003_001_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BlueTeal/OnToken_Cast_Spellbook_Loop_003_001_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenPurple/OnToken_Cast_Spellbook_Loop_003_001_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenYellow/OnToken_Cast_Spellbook_Loop_003_001_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/OrangeYellow/OnToken_Cast_Spellbook_Loop_003_001_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PinkYellow/OnToken_Cast_Spellbook_Loop_003_001_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PurpleRed/OnToken_Cast_Spellbook_Loop_003_001_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/White/OnToken_Cast_Spellbook_Loop_003_001_White_3x3_600x600.webm`
                     },
                     closed: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/Blue/OnToken_Cast_Spellbook_Loop_003_002_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BluePurple/OnToken_Cast_Spellbook_Loop_003_002_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BlueTeal/OnToken_Cast_Spellbook_Loop_003_002_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenPurple/OnToken_Cast_Spellbook_Loop_003_002_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenYellow/OnToken_Cast_Spellbook_Loop_003_002_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/OrangeYellow/OnToken_Cast_Spellbook_Loop_003_002_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PinkYellow/OnToken_Cast_Spellbook_Loop_003_002_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PurpleRed/OnToken_Cast_Spellbook_Loop_003_002_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/White/OnToken_Cast_Spellbook_Loop_003_002_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/Blue/OnToken_Cast_Spellbook_Loop_003_002_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BluePurple/OnToken_Cast_Spellbook_Loop_003_002_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BlueTeal/OnToken_Cast_Spellbook_Loop_003_002_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenPurple/OnToken_Cast_Spellbook_Loop_003_002_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenYellow/OnToken_Cast_Spellbook_Loop_003_002_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/OrangeYellow/OnToken_Cast_Spellbook_Loop_003_002_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PinkYellow/OnToken_Cast_Spellbook_Loop_003_002_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PurpleRed/OnToken_Cast_Spellbook_Loop_003_002_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/White/OnToken_Cast_Spellbook_Loop_003_002_White_3x3_600x600.webm`
                     }
                 },
                 instant: {
                     open: {
-                        blue: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/Blue/OnToken_Cast_Spellbook_Instant_003_001_Blue_3x3_600x600.webm`],
-                        bluepurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BluePurple/OnToken_Cast_Spellbook_Instant_003_001_BluePurple_3x3_600x600.webm`],
-                        blueteal: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BlueTeal/OnToken_Cast_Spellbook_Instant_003_001_BlueTeal_3x3_600x600.webm`],
-                        greenpurple: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenPurple/OnToken_Cast_Spellbook_Instant_003_001_GreenPurple_3x3_600x600.webm`],
-                        greenyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenYellow/OnToken_Cast_Spellbook_Instant_003_001_GreenYellow_3x3_600x600.webm`],
-                        orangeyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/OrangeYellow/OnToken_Cast_Spellbook_Instant_003_001_OrangeYellow_3x3_600x600.webm`],
-                        pinkyellow: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PinkYellow/OnToken_Cast_Spellbook_Instant_003_001_PinkYellow_3x3_600x600.webm`],
-                        purplered: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PurpleRed/OnToken_Cast_Spellbook_Instant_003_001_PurpleRed_3x3_600x600.webm`],
-                        white: [`${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/White/OnToken_Cast_Spellbook_Instant_003_001_White_3x3_600x600.webm`]
+                        blue: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/Blue/OnToken_Cast_Spellbook_Instant_003_001_Blue_3x3_600x600.webm`,
+                        bluepurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BluePurple/OnToken_Cast_Spellbook_Instant_003_001_BluePurple_3x3_600x600.webm`,
+                        blueteal: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/BlueTeal/OnToken_Cast_Spellbook_Instant_003_001_BlueTeal_3x3_600x600.webm`,
+                        greenpurple: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenPurple/OnToken_Cast_Spellbook_Instant_003_001_GreenPurple_3x3_600x600.webm`,
+                        greenyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/GreenYellow/OnToken_Cast_Spellbook_Instant_003_001_GreenYellow_3x3_600x600.webm`,
+                        orangeyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/OrangeYellow/OnToken_Cast_Spellbook_Instant_003_001_OrangeYellow_3x3_600x600.webm`,
+                        pinkyellow: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PinkYellow/OnToken_Cast_Spellbook_Instant_003_001_PinkYellow_3x3_600x600.webm`,
+                        purplered: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/PurpleRed/OnToken_Cast_Spellbook_Instant_003_001_PurpleRed_3x3_600x600.webm`,
+                        white: `${prefix}/jb2a_patreon/Library/Generic/On_Token/Cast/Spellbook/003/White/OnToken_Cast_Spellbook_Instant_003_001_White_3x3_600x600.webm`
                     }
                 }
             }
